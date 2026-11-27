@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 
 # Assignment 06: Introduction to Express.js
 
@@ -7,7 +7,7 @@
 ## Objective
 Learn how to create a basic web server using Node.js and Express.js.
 
-## Technologies Used
+# Technologies Used
 - Node.js
 - Express.js
 - JavaScript
@@ -59,7 +59,3 @@ and returns a successful registration response.
 Testing
 
 GET and POST requests were tested using Postman.
-
-=======
-# assignment-06-express
->>>>>>> 8382db3798fccfd6999878441c8531fccceec05c
