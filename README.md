@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Assignment 06: Introduction to Express.js
 
@@ -59,3 +60,6 @@ Testing
 
 GET and POST requests were tested using Postman.
 
+=======
+# assignment-06-express
+>>>>>>> 8382db3798fccfd6999878441c8531fccceec05c
